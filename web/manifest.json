@@ -1,0 +1,9 @@
+{
+  "name": "শুভ বিবাহ",
+  "short_name": "শুভ বিবাহ",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#3F0A0E",
+  "theme_color": "#3F0A0E",
+  "description": "Bengali wedding invitation"
+}
